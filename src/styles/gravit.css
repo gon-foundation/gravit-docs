@@ -1,3 +1,35 @@
 /* Gravit blue accent, light and dark */
 :root[data-theme='light'] { --sl-color-accent-low: #d6f0ff; --sl-color-accent: #0077c2; --sl-color-accent-high: #00345a; }
 :root { --sl-color-accent-low: #00284a; --sl-color-accent: #00aaff; --sl-color-accent-high: #bfe9ff; }
+
+/* 5 Dec 2026: same look as the other Gravit sites (dark blue, glow, tiles that lift on hover) */
+:root:not([data-theme='light']) {
+  --sl-color-bg: #020b1a; --sl-color-bg-nav: #030d20; --sl-color-bg-sidebar: #030d20;
+  --sl-color-hairline: rgba(100, 180, 255, .18); --sl-color-hairline-light: rgba(100, 180, 255, .12);
+  --sl-color-white: #e8f4ff; --sl-color-gray-2: rgba(220, 235, 255, .85); --sl-color-gray-3: rgba(200, 225, 255, .65);
+  --sl-color-accent: #4fc3f7; --sl-color-accent-high: #cfeeff;
+}
+:root:not([data-theme='light']) body {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(0, 80, 180, .22) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 50% 38%, rgba(0, 130, 255, .12) 0%, transparent 60%),
+    #020b1a;
+  background-attachment: fixed;
+}
+.site-title img { filter: drop-shadow(0 0 10px rgba(0, 150, 255, .45)); }
+.card, .sl-link-card {
+  border: 1px solid rgba(100, 180, 255, .18) !important; border-radius: 16px !important;
+  background: rgba(2, 12, 30, .62) !important; box-shadow: none !important;
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.card:hover, .sl-link-card:hover, .sl-link-card:focus-within {
+  transform: translateY(-4px); border-color: rgba(140, 210, 255, .5) !important; box-shadow: 0 0 28px rgba(0, 150, 255, .25) !important;
+}
+:root[data-theme='light'] .card, :root[data-theme='light'] .sl-link-card { background: rgba(255, 255, 255, .9) !important; }
+.gravit-family { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin: 2.5rem 0 .6rem;
+  font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.gravit-family a { color: var(--sl-color-gray-3); text-decoration: none; }
+.gravit-family a:hover { color: var(--sl-color-white); }
+.gravit-family-label { color: #4fc3f7; }
+.gravit-origin { text-align: center; font-size: 13px; color: var(--sl-color-gray-3); margin: 0 0 1.5rem; }
+@media (prefers-reduced-motion: reduce) { .card, .sl-link-card { transition: none; } .sl-link-card:hover { transform: none; } }

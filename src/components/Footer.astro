@@ -1,0 +1,15 @@
+---
+// 5 Dec 2026: the default footer plus the Gravit family strip, as on the other Gravit sites.
+import Default from '@astrojs/starlight/components/Footer.astro';
+---
+<Default><slot /></Default>
+<div class="gravit-family" aria-label="Gravit family">
+	<span class="gravit-family-label">Gravit family</span>
+	<a href="https://gon.foundation">Foundation</a>
+	<a href="https://gravitopennetwork.org">Network</a>
+	<a href="https://gravitverifier.space">Verifier</a>
+	<a href="https://gravitpath.world">Path</a>
+	<a href="https://github.com/gon-foundation">Code</a>
+	<a href="https://datatracker.ietf.org/doc/draft-gravit-gevp/">Standard</a>
+</div>
+<p class="gravit-origin">From <span role="img" aria-label="Switzerland">🇨🇭</span> to the rest of the world</p>
