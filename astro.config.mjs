@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-	site: 'https://docs.gravit.world',
+	site: 'https://docs.gravitopennetwork.org',
 	integrations: [
 		starlight({
 			title: 'Gravit Docs',
@@ -17,10 +17,10 @@ export default defineConfig({
 			editLink: { baseUrl: 'https://github.com/gon-foundation/gravit-docs/edit/main/' },
 			lastUpdated: true,
 			customCss: ['./src/styles/gravit.css'],
-			components: { SiteTitle: './src/components/SiteTitle.astro' },
+			components: { SiteTitle: './src/components/SiteTitle.astro', Footer: './src/components/Footer.astro' },
 			head: [
-				// Light theme by default, like most documentation; the reader's own choice is kept.
-				{ tag: 'script', content: "try{if(!localStorage.getItem('starlight-theme'))localStorage.setItem('starlight-theme','light')}catch(e){}" },
+				// 5 Dec 2026: dark by default, like the other Gravit sites; the reader's own choice is kept.
+				{ tag: 'script', content: "try{if(!localStorage.getItem('starlight-theme'))localStorage.setItem('starlight-theme','dark')}catch(e){}" },
 			],
 			sidebar: [
 				{ label: 'Start here', items: ['start/first-check', 'start/get-key', 'start/plans'] },
