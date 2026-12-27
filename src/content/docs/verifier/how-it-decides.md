@@ -27,7 +27,7 @@ Each rule is a published, versioned binding; every decision lists the rules it a
 ## Run it yourself
 
 ```bash
-pip install "git+https://github.com/gravit-open-network-foundation/verifier@v0.6.0"
+pip install "git+https://github.com/gon-foundation/verifier@v0.12.0"
 ```
 
-Source, the 47 golden vectors and the Rust port: [github.com/gravit-open-network-foundation/verifier](https://github.com/gravit-open-network-foundation/verifier). You can also run it [in your browser](https://gravitverifier.space/sandbox/).
+Source, the 65 golden vectors and the Rust, Go and TypeScript ports: [github.com/gon-foundation/verifier](https://github.com/gon-foundation/verifier). You can also run it [in your browser](https://gravitverifier.space/sandbox/).
